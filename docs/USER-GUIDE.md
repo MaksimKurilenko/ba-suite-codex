@@ -10,10 +10,12 @@
 
 Нужен **Codex CLI** версии 2026+ (с нативными субагентами и скиллами).
 
+> **Доступ:** репозиторий приватный. Сначала попроси владельца добавить тебя в **collaborators** (или быть в org компании) и настрой git по **SSH** (SSH-ключ в твоём GitHub-аккаунте) — URL ниже именно SSH.
+
 **Установка:**
 ```
-git clone <repo-or-folder> ba-agent-suite-codex
-cd ba-agent-suite-codex
+git clone git@github.com:MaksimKurilenko/ba-suite-codex.git
+cd ba-suite-codex
 ./install-codex.sh
 ```
 

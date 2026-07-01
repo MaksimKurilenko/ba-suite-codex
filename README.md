@@ -26,11 +26,16 @@ ba-agent-suite-codex/
     config.example.yaml # sources + artifact output (locations only, never tokens)
 ```
 
+## Access (private repo)
+This repository is **private**. To install, a teammate must first have read access:
+- ask the owner to add them as a **collaborator** (GitHub → repo → Settings → Collaborators), or be a member of the org that owns it;
+- have git set up for GitHub over **SSH** (an SSH key added to their GitHub account) — the clone URL below is SSH.
+
 ## Install
 Requires the Codex CLI (2026+; native subagents + skills).
 ```
-git clone <this-folder-or-repo>
-cd ba-agent-suite-codex
+git clone git@github.com:MaksimKurilenko/ba-suite-codex.git
+cd ba-suite-codex
 ./install-codex.sh
 ```
 This writes:
