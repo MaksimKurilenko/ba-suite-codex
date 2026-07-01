@@ -1,0 +1,26 @@
+# BA Agent Suite — project/user configuration (ALL fields optional).
+# Resolution: ./.ba-suite/config.yaml (project) is merged OVER ~/.ba-suite/config.yaml (global);
+# project keys win, arrays are replaced. Holds LOCATIONS ONLY — never tokens/credentials.
+# Create a copy with:  /ba-suite:config init [project|global]
+
+project: Example Project              # optional label
+
+# WHERE existing requirements knowledge lives (A14 reads these for context).
+sources:
+  jira:
+    base_url: https://your-org.atlassian.net
+    project_keys: [ABC]
+    # jql: "project = ABC ORDER BY updated DESC"   # optional refinement
+  confluence:
+    base_url: https://your-org.atlassian.net/wiki
+    space_keys: [REQ]
+    # root_pages: ["https://your-org.atlassian.net/wiki/spaces/REQ/pages/123"]
+  # other:                                          # any extra URL-addressable store
+  #   - { name: "SharePoint Reqs", url: "https://…", notes: "…" }
+
+# WHERE produced artifacts go (A14 routes outputs here).
+artifacts:
+  local_path: ./ba-artifacts          # ALWAYS written here (created if missing)
+  # publish:                          # optional external write-back (used only if a write connection exists)
+  #   confluence: { space_key: REQ, parent_page: "https://your-org.atlassian.net/wiki/spaces/REQ/pages/456" }
+  #   jira: { project_key: ABC }
