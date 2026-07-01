@@ -9,6 +9,8 @@ untouched as the reference; this folder holds the Codex-native transform + insta
 - **178 technique skills** + 3 glue skills (`ba`, `config`, `templates`) → Codex `SKILL.md` skills.
 - **Reference docs** (registry, control-overlays, skill-index, coverage-matrix, A0 protocol, A14 templates).
 
+> 📖 **Пользовательский гайд:** [docs/USER-GUIDE.md](docs/USER-GUIDE.md) — установка, вызов, команды-скиллы, агенты, конфигурация и шаблоны.
+
 ## Layout
 ```
 ba-agent-suite-codex/
